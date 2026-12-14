@@ -142,7 +142,14 @@ img{
     height: 80%;  
 }
 
+.page-2{
+    /* background-image: url(./circut.bg.png) */
+    background-color: #f7f6f4;
+}
 
+.page-2 p{
+    font-size: 23px; 
+}
 /* media queries */
 @media (min-width: 768px) {
     body{
