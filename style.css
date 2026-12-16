@@ -26,7 +26,6 @@
 body{ 
     display: grid; 
     grid-template-columns: 1fr;
-        /* background-image: url(./circut.bg.png) */
     background-color: #f7f6f4;
     }
 
@@ -43,7 +42,6 @@ body{
     width: 100%;
     margin: auto;
 }
-
 .home-navbar{
     display: flex; 
     justify-content: space-evenly;
@@ -66,16 +64,23 @@ a:hover{
 
 h1{
     font-family: "Black Mango";
-    font-size: 32px;  
+    font-size: 42px;  
 }
 
+h2{
+    font-family: "Abril Fatface";
+    font-size: 25px;
+    font-weight: 100;
+}
 p, a{
     font-family: "Darker Grotesque", serif;
     font-size: 20px; 
 }
 
 a{
-    font-size: 18px; 
+    font-size: 25px; 
+    text-decoration: none;
+    font-weight: bold; 
 }
 
 h2{
@@ -125,8 +130,9 @@ footer p{
 
 footer{
     text-align: center;
+    align-content: center;
 }
-.main-container{
+.main-container, .more{
     display: grid;
     grid-template-columns: 1fr;
     width: 100%;
@@ -168,7 +174,50 @@ nav{
     align-items: center; 
     padding: 25px 5%; 
 }
+.work-box{
+    background-color: white;
+    border: 2px solid #0d69a9; 
+    border-radius: 12px; 
+    padding: 10px; 
+}
+.work-box h2 {
+    line-height: 0;
+}
 
+.work-header{
+    display: grid;
+    width: 100%;
+    margin: auto;
+    gap: 25px; 
+    padding: 50px; 
+    box-sizing: border-box;
+}
+
+button{
+    background-color: #d97706;
+    padding: 15px; 
+    text-align: center;
+    border-radius: 20px; 
+}
+
+.footer-logos{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+
+.footer-logos img{
+    width: 24px; 
+    height: auto; 
+}
+video{
+    display: block; 
+    max-width: 700px; 
+    width: 70%; 
+    margin: 0px auto; 
+    border: 2px #caddfa solid; 
+}
 
 /* media queries */
 @media (min-width: 768px) {
@@ -192,5 +241,11 @@ nav{
     }
     .work-container{
         display: grid; 
+        grid-template-columns: 1fr 1fr; 
+        gap:2rem;
+        padding: 50px; 
+        }
+    video{
+        max-width: 1200px; 
     }
-}
+    } 
