@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang = "eng">
+<html lang = "en">
 <head>
     <meta charset = "utf-8">
-    <meta name = "viewport"; content="width=device-width, initial-scale=1.0">
+    <meta name = "viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
-    <link rel = "stylesheet"; href = "style.css">
+    <link rel = "stylesheet" href = "style.css">
 </head>
 <body>
     <header class = "header-2">
@@ -18,34 +18,36 @@
 <main class = "about-me">
     <article>
         <h1>About Me</h1>
-    <p>I am junior at NYU studying Media, Culture, and Communication with a minor in Business, Entertainment, Media, and Technology. I am passionate about public relations and brand marketing, especially within the entertainment industry.</p>
+    <p>I'm a junior at NYU studying Media, Culture, and Communication with a minor in Business, Entertainment, Media, and Technology. I am passionate about public relations and brand marketing, especially within the entertainment industry.</p>
     <p>Originally from New Jersey, I'm always exploring how media and communication create a unique brand identity and shape consumer behavior. With experience interning in PR, marketing, and social media, I'm always eager to continue learning and grow.</p>
     <button id = "fun-fact-button">Fun Fact About Me</button>
     <p id = "fun-fact-msg"></p>
     </article>
     <figure>
-    <img src = "./images/me-1x.jpg" srcset = "./images/me-2x.jpg" 2x alt = "Photo of me" >
+    <img src = "./images/me-1x.jpg" srcset = "./images/me-2x.jpg 2x" width = "514" height = "685" alt = "Photo of me" >
     </figure>
 </main>
 <hr>
 <section>
+    <article>
     <h2>In my life</h2>
     <p>Outside of school, I enjoy watching basketball, playing video games, collecting smiskis, and trying new cafes. I love the Knicks and the Liberty. I'm also an AMC A-lister and very passionate about my LetterBoxd reviews.</p>
     <p>One of my favorite songs is "Self Control" by Frank Ocean. Listen below!</p>
+    </article>
     <section>
-        <video width = 640 controls preload = "metadata">
-            <source src  = "./selfcontrol.mp4">
-            </video>
+        <video width="600" height="250" controls preload="metadata">
+            <source src="./video/selfcontrol.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>     
     </section>
-    </video>
 </section>
 <footer>
-    <p>Lets's Connect!</p>
+    <p>Let's Connect!</p>
         <p>yumikolin1105@gmail.com</p>
         <div class = "footer-logos">
-    <a href = "https://www.linkedin.com/in/yumiko-lin/"><img src = "./images/linkedin-1x.svg" alt = "LinkedIn Logo"></a>
+    <a href = "https://www.linkedin.com/in/yumiko-lin/"><img src = "./images/linkedin-1x.svg" srcset = "./images/linkedin-2x.svg 2x" width = "12" height = "12" alt = "LinkedIn Logo"></a>
     </div>
 </footer>
 </div>
-<script src = ./script.js></script>
+<script src = "./script.js"></script>
 </body>
