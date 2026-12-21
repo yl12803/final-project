@@ -176,7 +176,7 @@ img{
     border-bottom: 1px solid #0b2545; 
 
 }
-.about me p {
+.about-me p {
     font-size: 23px; 
 }
 nav{
@@ -221,6 +221,7 @@ button{
 .footer-logos img{
     width: 24px; 
     height: auto; 
+    display: block; 
 }
 video{
     display: block; 
@@ -234,6 +235,7 @@ video{
 @media (min-width: 768px) {
     body{
         margin: 0px; 
+        max-width: 100%;
 
     }
     .name-text h1 {
@@ -255,6 +257,7 @@ video{
         grid-template-columns: 1fr 1fr; 
         gap:2rem;
         padding: 50px; 
+        max-width: 100%;
         }
     video{
         max-width: 1200px; 
