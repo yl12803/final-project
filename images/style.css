@@ -1,0 +1,265 @@
+/* style */
+@font-face {
+    font-family: "Abril Fatface" ;
+    src: url(./fonts/AbrilFatface-Regular.ttf);
+    format: ("truetype"); 
+}
+
+@font-face {
+    font-family: "Lato" ;
+    src: url(./fonts/Lato-Regular.ttf);
+    format: ("truetype"); 
+}
+
+@font-face {
+    font-family: "Black Mango" ;
+    src: url(./fonts/Black\ Mango\ Regular.ttf);
+    format: ("truetype"); 
+}
+
+@font-face {
+    font-family: "Darker Grotesque" ;
+    src: url(./fonts/DarkerGrotesque-Regular.ttf);
+    format: ("truetype"); 
+}
+
+body{ 
+    display: grid; 
+    grid-template-columns: 1fr;
+    background-color: #f7f6f4;
+    }
+
+.homepage{ /* made using a gradient maker website coolors.com */ 
+    background: hsla(40, 16%, 96%, 1);
+    background: radial-gradient(circle, hsla(40, 16%, 96%, 1) 34%, hsla(216, 83%, 89%, 1) 72%);
+    background: -moz-radial-gradient(circle, hsla(40, 16%, 96%, 1) 34%, hsla(216, 83%, 89%, 1) 72%);
+    background: -webkit-radial-gradient(circle, hsla(40, 16%, 96%, 1) 34%, hsla(216, 83%, 89%, 1) 72%);
+    filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#F7F6F4", endColorstr="#CADDFA", GradientType=1 );
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    margin: auto;
+}
+.home-navbar{
+    display: flex; 
+    justify-content: space-evenly;
+    align-items: center;
+    border: 1.5px solid black; 
+    border-radius: 20px;
+    width: fit-content;
+    margin: 20px auto 10px;
+    flex-wrap: wrap;
+    gap: 35px; 
+    padding: 8px 28px; 
+    background-color: #caddfa; 
+}
+a:link{ 
+color: #081f5c; 
+}
+
+a:visited{
+    color:#0f766e; 
+}
+
+a:hover{
+    background-color: aliceblue;
+    color:#d97706; 
+}
+
+a:active{
+    color: red; 
+}
+
+
+h1{
+    font-family: "Black Mango";
+    font-size: 42px;  
+}
+
+h2{
+    font-family: "Abril Fatface";
+    font-size: 25px;
+    font-weight: 100;
+}
+p, a{
+    font-family: "Darker Grotesque", serif;
+    font-size: 20px; 
+}
+
+a{
+    font-size: 25px; 
+    text-decoration: none;
+    font-weight: bold; 
+}
+
+h2{
+    font-family: "Abril Fatface";
+} 
+
+.main-page{
+    display: flex;
+    align-items: flex-end;   
+    justify-content: flex-start;
+    height: 100vh;
+    padding: 50px;
+    box-sizing: border-box;
+}
+
+.name-text{
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+
+}
+.name-text p{
+    margin-bottom: 50px;
+    font-size: 35px; 
+    text-align: left;
+}
+
+.name-text h1{
+    display: block; 
+    margin: 0;
+    font-size: 98px; 
+    line-height: 0.9;
+    font-weight: 200;
+    color: #081f5c; 
+}
+
+hr{
+    width: 75%; 
+    border-top: 1px solid #081f5c;
+    overflow: visible;
+    display: block;
+}
+
+footer p{
+    font-size: 20px; 
+}
+
+footer{
+    text-align: center;
+    align-content: center;
+}
+.main-container, .more{
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    margin: auto;
+    gap: 25px; 
+    padding: 50px; 
+    box-sizing: border-box;
+    max-width: 1200px;
+
+}
+
+.work-container{
+    display: grid;
+    width: 100%;
+    margin: auto;
+    gap: 25px; 
+    padding: 50px; 
+    box-sizing: border-box;
+    max-width: 1200px;
+}
+img{
+    display: block; 
+    max-width: 100%; 
+    height: 80%;  
+}
+
+.header-2{
+    background-color: #caddfa;
+    display: block;
+    border-bottom: 1px solid #0b2545; 
+
+}
+.about me p {
+    font-size: 23px; 
+}
+nav{
+    display: flex;
+    justify-content: space-evenly; 
+    align-items: center; 
+    padding: 25px 5%; 
+}
+.work-box{
+    background-color: white;
+    border: 2px solid #0d69a9; 
+    border-radius: 12px; 
+    padding: 10px; 
+}
+.work-box h2 {
+    line-height: 0;
+}
+
+.work-header{
+    display: grid;
+    width: 100%;
+    margin: auto;
+    gap: 25px; 
+    padding: 50px; 
+    box-sizing: border-box;
+}
+
+button{
+    background-color: #d97706;
+    padding: 15px; 
+    text-align: center;
+    border-radius: 20px; 
+}
+
+.footer-logos{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+
+.footer-logos img{
+    width: 24px; 
+    height: auto; 
+    display: block; 
+}
+video{
+    display: block; 
+    max-width: 700px; 
+    width: 70%; 
+    margin: 0px auto; 
+    border: 2px #caddfa solid; 
+}
+
+/* media queries */
+@media (min-width: 768px) {
+    body{
+        margin: 0px; 
+        max-width: 100%;
+
+    }
+    .name-text h1 {
+        font-size: 250px;
+    }
+
+    .name-text p {
+        font-size: 35px;
+    }
+    .about-me{
+        display: grid; 
+        grid-template-columns: 1fr 450px;
+        gap:2rem;
+        align-items:start;
+
+    }
+    .work-container{
+        display: grid; 
+        grid-template-columns: 1fr 1fr; 
+        gap:2rem;
+        padding: 50px; 
+        max-width: 100%;
+        }
+    video{
+        max-width: 1200px; 
+    }
+    } 
